@@ -1,0 +1,166 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("S__381411330.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+
+  font-size: 40px; 
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 40px;
+  border-left: 5px solid red;
+  padding-left: 10px;
+}
+h3 {
+  font-size: 40px;
+  border-left: 5px solid red;
+  padding-left: 10px;
+}
+h4 {
+  font-size: 40px;
+  border-left: 5px solid red;
+  padding-left: 10px;
+}
+h5 {
+  font-size: 40px;
+  border-left: 5px solid red;
+  padding-left: 10px;
+}
+h6 {
+  font-size: 40px;
+  border-left: 5px solid red;
+  padding-left: 10px;
+}
+
+li {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+p {
+  font-size: 30px;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+}
+
+.hero {
+  height: 100vh;
+  background: url("images/photo1.jpg") center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+section {
+  padding: 30px;
+}
+
+h2 {
+  border-left: 5px solid red;
+  padding-left: 10px;
+}
+
+.gallery {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding-bottom: 10px;
+}
+
+.gallery img {
+  height: 200px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+
+.insta-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #E1306C;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.scroll-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+#modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+#modal img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 10px;
+}
+
+.scroll-gallery {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding-bottom: 10px;
+}
+
+.scroll-gallery img {
+  height: 200px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.hero h1 {
+  font-size: 64px;
+  letter-spacing: 3px;
+}
+
+.hero p {
+  font-size: 28px;
+  opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+}
+
